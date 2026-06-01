@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:10,000
+Oh no! Where did all the colors go?
+
+2
+00:00:10,000 --> 00:00:25,000
+Lumi found a magic map.
+Let's find the red, blue, and yellow light!
+
+3
+00:00:25,000 --> 00:00:50,000
+In the garden, Lumi helps the bunny.
+Great! We found the red light!
+
+4
+00:00:50,000 --> 00:01:15,000
+At the river, we solved the shape puzzle.
+Awesome! Here comes the blue light!
+
+5
+00:01:15,000 --> 00:01:40,000
+A little bird is sad.
+Lumi sings kindly, and the yellow light appears!
+
+6
+00:01:40,000 --> 00:02:00,000
+Red, blue, yellow—shine together!
+The town is colorful again!
+
+7
+00:02:00,000 --> 00:02:20,000
+What color is this?
+Can you say it with me?
+
+8
+00:02:20,000 --> 00:02:30,000
+Great job, friends!
+See you in the next adventure!
